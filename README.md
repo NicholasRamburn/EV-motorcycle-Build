@@ -1,2 +1,27 @@
 # EV-motorcycle-Build
 72V electric motorcycle - custom battery pack, BLDC drivetrain, custom motor-controller tuning
+
+## System Overview
+
+| Platform | Yamaha 2017 WR250F |
+
+| Motor | QS 138 70h V3 |
+
+| Controller | Fardriver ND72850 |
+
+| Battery | RS50 21700 cells (20s10p configuration) |
+
+| Range | 130km (estimated) |
+
+| Top Speed | 100-110km/h (estimated) |
+
+## Build purpose, why did I build this?
+This build isnt just something to sit pretty on a resume, my whole life ive been fascinated with movement and how society molds transportation. I decided to build this project as an excersise to demonstrate my ability as an engineering technician to face and solve problems, and to materialize my ideal mode of transportation; something clean, quick, simple, and efficient.
+## Key design decisions
+Every decision in this build has been made with simplicty and efficiency in mind. The motor model is widely used for motorcycle builds and has some aftermarket support giving me more felxibility in its implementation. The motor mounts are CNC machined and are designed to fit near universally in 250CC and 450CC dirtbike frames mounts. The controller model was chosen to give good headroom for any desired power upgrades in the future, and also ensured that I wouldnt have to worry about controller overheating since its graded for much higher current than I'll be running through it. The internal architechture of the battery was designed to allow for a very standard size steel case, allowing it to be swapped to other projects or builds in the future. The donor frame also has good aftermarket and OEM support for the more standard dirtbike parts making the tuning and maintenance aspect straightforward. I also valued getting a newer model frame, whcih are typically made of aluminum, whcih is lighter and will offer weight savings, susequentially improving power efficiency and top speed metrics.
+
+## Issues overcome
+The main faults faced during this build can be classified into two categories, mechanical and electrical. On the mechanical front the fitment of the motor, controller, bettery and wiring proved to be a challenge. The controller had no available space in the frame to be mounted so it needed to be relocated; I chose to fabricate custom mounts and mount the controller in the subrame of the bike under the seat. This way it would get adequate ventillation and would still remain protected from the elements and any road debris. The battery was the next issue, the frame had a multitude of mounts available but keeping with the build emphasis of simplicity I decided to design a panel structure that would bolt together rather than a complex welded internal frame. Using a 3D modelling software im modelling the panels necessary and will have them CNC cut out of high strength aluminum to save weight compared to steel. This makes it easier to assemble and will be lighter resulting in better range numbers and a more efficient use of power.
+
+
+## Build photos:
