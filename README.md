@@ -25,7 +25,7 @@ This build isn't just something to sit on a resume. My whole life I've been
 fascinated with movement and how society shapes transportation. I built this
 project as a practical exercise in engineering problem-solving — and to
 materialise my ideal mode of transportation: something clean, quick, simple,
-and efficient. Every decision reflects a real tradeoff, not just a parts list.
+and efficient. Every decision reflects a tradeoff, not just a parts list.
 
 ---
 
@@ -41,26 +41,26 @@ dirt bike frames.
 **Controller:** The Fardriver ND72850 was chosen for its headroom above my
 operating current — it's rated well above what I'm running, which eliminates
 controller overheating as a concern and leaves room for future power upgrades
-without a hardware swap.
+without needing to swap hardware.
 
 **Battery architecture:** The internal cell layout was designed around a
 standard rectangular steel case, meaning the pack can be transplanted to
 other builds in the future. The 20s10p configuration gives a good balance of
-voltage headroom and capacity for the target range.
+voltage headroom and capacity for the intended use.
 
 **Donor frame:** The WR250F has strong OEM and aftermarket parts availability,
 keeping maintenance straightforward. Newer model aluminium frames save weight
-over steel, improving power efficiency and range — letting me extract as much
+over steel, improving power efficiency and range — letting me sqeeze as much
 value from the powertrain as possible.
 
 ---
 
 ## Problems I solved
 
-**Mechanical — controller placement:** The Fardriver had no viable mounting
+**Mechanical — controller placement:** The controller had no viable mounting
 space within the main frame triangle. I fabricated custom mounts and relocated
-it to the subframe under the seat, where it gets adequate ventilation, stays
-protected from road debris, and keeps the centre of gravity low.
+it to the subframe under the seat, where it gets good ventilation and stays
+protected from road debris.
 
 **Mechanical — battery enclosure:** Rather than a complex welded internal
 frame, I designed a panel-based structure that bolts together using the
@@ -69,9 +69,7 @@ aluminium — lighter than steel, easier to assemble, and fully modular.
 I'm currently modelling the panels in Fusion 360 before sending for cutting.
 
 **Electrical — ignition circuit fault:** On first power-up the system failed
-to boot — the Bluetooth diagnostics transmitter wasn't sending a signal and
-the LED accessories weren't receiving power. Knowing all three symptoms pointed
-upstream, I suspected the controller wasn't receiving power correctly. After
+to boot — the Bluetooth diagnostics transmitter wasn't sending a signal, and the small LED on the transmitter wasnt blinking. Knowing the LED would still turn on regardless of the bluetooth function, I suspected the controller wasn't receiving power correctly and in turn not feeding the transmitter. After
 researching the Fardriver's boot sequence and checking the wiring diagram, I
 identified the root cause: the controller requires a completed circuit across
 the ignition wires to initialise. The ignition hadn't been wired into the
