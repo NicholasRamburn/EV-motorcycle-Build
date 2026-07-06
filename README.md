@@ -1,23 +1,94 @@
-# EV-motorcycle-Build
-72V electric motorcycle - custom battery pack, BLDC drivetrain, custom motor-controller tuning
+# 72V Electric Motorcycle Build
+
+> Custom ground-up EV conversion — battery pack, BMS, BLDC drivetrain, and
+> chassis integration on a Yamaha WR250F donor frame.
+
+---
 
 ## System Overview
-| spec | detail |
+
+| Spec | Detail |
 |------|--------|
 | Platform | Yamaha 2017 WR250F |
-| Motor | QS 138 70h V3 |
+| Motor | QS 138 70H V3 (BLDC) |
 | Controller | Fardriver ND72850 |
-| Battery | RS50 21700 cells (20s10p configuration) |
-| Range | 130km (estimated) |
-| Top Speed | 100-110km/h (estimated) |
+| Battery | RS50 21700 cells — 20s10p configuration |
+| Nominal voltage | 72V |
+| Estimated range | 130 km |
+| Estimated top speed | 100–110 km/h |
 
-## Build purpose, why did I build this?
-This build isn't just something to sit pretty on a resume, my whole life I've been fascinated with movement and how society molds transportation. I decided to build this project as an exersise to demonstrate my ability as an engineering technician to face and solve problems, and to materialize my ideal mode of transportation; something clean, quick, simple, and efficient.
+---
+
+## Why I built this
+
+This build isn't just something to sit on a resume. My whole life I've been
+fascinated with movement and how society shapes transportation. I built this
+project as a practical exercise in engineering problem-solving — and to
+materialise my ideal mode of transportation: something clean, quick, simple,
+and efficient. Every decision reflects a real tradeoff, not just a parts list.
+
+---
+
 ## Key design decisions
-Every decision in this build has been made with simplicity and efficiency in mind. The motor model is widely used for motorcycle builds and has some aftermarket support giving me more flexibility in its implementation. The motor mounts are CNC machined and designed to fit near universally in 250CC and 450CC dirtbike frames mounts. The controller model was chosen to give good headroom for any desired power upgrades in the future, and also ensured that I wouldn't have to worry about controller overheating since its graded for much higher current than I'll be running through it. The internal architecture of the battery was designed to allow for a very standard size steel case, allowing it to be swapped to other projects or builds in the future. The donor frame also has good aftermarket and OEM support making the tuning and bike maintenance (bushings, bearings, bolts, linkage etc...) aspects straightforward. I also valued getting a newer model frame, which are typically lighter due to them being made of aluminum instead of steel. The lower weight results in efficiency improvements as well as performance improvements, letting me get as much value from my powertrain as possible.
 
-## Issues overcome
-The main faults faced during this build can be classified into two categories, mechanical and electrical. On the mechanical front the fitment of the controller and battery proved to be a challenge. The controller had no available space in the frame to be mounted so it needed to be relocated. I chose to fabricate custom mounts and mount the controller in the subrame of the bike under the seat. This way it would get adequate ventilation and would still remain protected from the elements and any road debris. The battery was the next issue, the frame had a multitude of mounts available so in keeping with the build emphasis of simplicity I decided to design a panel structure that would bolt together utilizing the existing mounts rather than a complex welded internal frame. Using a 3D modelling software im modelling the panels necessary and will have them CNC cut out of high strength aluminum to save weight compared to steel. This will make assembly easier and will be lighter, resulting in an increase in power efficiency. On the electrical front there were a couple things that needed correcting. The first time I tried to turn the bike on it failed to boot, the bluetooth diagnostics transmitter was also failing to send a signal, the LED it has wass also not getting power. At this point I knew the controller was likely failing to recieve power properly, after some research and diagnosing I came to the conclusion that the ignition wires were at fault. The internal wiring of the controller only allows it to boot if the circuit is completed across the ignition wires. I managed to find an ignition that would complete the circuit and wired it into the circuit according to the wiring diagram. This fixed the issue and I managed to boot the system.
+Every choice in this build was made with simplicity and efficiency in mind.
 
+**Motor:** The QS 138 is widely used in motorcycle conversions and has solid
+aftermarket support, giving flexibility in implementation. The motor mounts
+are CNC machined and designed to fit near-universally in 250cc and 450cc
+dirt bike frames.
 
-## Build photos:
+**Controller:** The Fardriver ND72850 was chosen for its headroom above my
+operating current — it's rated well above what I'm running, which eliminates
+controller overheating as a concern and leaves room for future power upgrades
+without a hardware swap.
+
+**Battery architecture:** The internal cell layout was designed around a
+standard rectangular steel case, meaning the pack can be transplanted to
+other builds in the future. The 20s10p configuration gives a good balance of
+voltage headroom and capacity for the target range.
+
+**Donor frame:** The WR250F has strong OEM and aftermarket parts availability,
+keeping maintenance straightforward. Newer model aluminium frames save weight
+over steel, improving power efficiency and range — letting me extract as much
+value from the powertrain as possible.
+
+---
+
+## Problems I solved
+
+**Mechanical — controller placement:** The Fardriver had no viable mounting
+space within the main frame triangle. I fabricated custom mounts and relocated
+it to the subframe under the seat, where it gets adequate ventilation, stays
+protected from road debris, and keeps the centre of gravity low.
+
+**Mechanical — battery enclosure:** Rather than a complex welded internal
+frame, I designed a panel-based structure that bolts together using the
+frame's existing mounts. The panels will be CNC cut from high-strength
+aluminium — lighter than steel, easier to assemble, and fully modular.
+I'm currently modelling the panels in Fusion 360 before sending for cutting.
+
+**Electrical — ignition circuit fault:** On first power-up the system failed
+to boot — the Bluetooth diagnostics transmitter wasn't sending a signal and
+the LED accessories weren't receiving power. Knowing all three symptoms pointed
+upstream, I suspected the controller wasn't receiving power correctly. After
+researching the Fardriver's boot sequence and checking the wiring diagram, I
+identified the root cause: the controller requires a completed circuit across
+the ignition wires to initialise. The ignition hadn't been wired into the
+circuit yet. I sourced a compatible ignition switch, wired it in according to
+the wiring diagram, and verified the circuit was complete before retrying.
+The system booted correctly on the next attempt with all accessories
+initialising as expected.
+
+---
+
+## Build photos
+
+*Photos coming as the build progresses.*
+
+---
+
+## About this project
+
+Active build — documentation and photos will be added as each stage completes.
+Questions about component choices or build decisions? Open an issue.
