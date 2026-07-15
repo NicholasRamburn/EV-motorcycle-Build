@@ -82,7 +82,28 @@ initialising as expected.
 
 ## Build photos
 
-*Photos coming as the build progresses.*
+## Build photos
+
+### 01 — Donor bike acquired
+![Yamaha WR250F donor bike as acquired](photos/01-donor-bike-acquired.jpg)
+
+### 02 — Frame stripped
+![Frame fully stripped and on the lift ready for conversion](photos/02-frame-stripped.jpg)
+
+### 03 — Motor mounted
+![QS138 BLDC motor mounted in frame triangle with drive sprocket](photos/03-motor-mounted.jpg)
+
+### 04 — Controller fabrication
+![Fardriver ND72850 controller with custom aluminium mount bracket](photos/04-controller-fabrication.jpg)
+
+### 05 — Battery enclosure
+![Modular bolted aluminium battery enclosure panel structure](photos/05-battery-enclosure.jpg)
+
+### 06 — Drivetrain installed
+![Motor and controller installed with phase wiring routed](photos/06-motor-controller-installed.jpg)
+
+### 07 — Current build state
+![Build current state — reassembly in progress](photos/07-build-current-state.jpg)
 
 ---
 
